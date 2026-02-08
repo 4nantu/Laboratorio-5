@@ -1,0 +1,137 @@
+<!DOCTYPE HTML>
+<!--
+	Phantom by HTML5 UP
+	html5up.net | @ajlkn
+-->
+<html>
+	<head>
+		<title>Eye Tracking Demo - Phantom</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+		<div id="wrapper">
+
+			<!-- Header -->
+			<header id="header">
+				<div class="inner">
+					<a href="index.html" class="logo">
+						<span class="symbol"><img src="images/logo.svg" alt="" /></span>
+						<span class="title">Phantom</span>
+					</a>
+					<nav>
+						<ul>
+							<li><a href="#menu">Menu</a></li>
+						</ul>
+					</nav>
+				</div>
+			</header>
+
+			<!-- Menu -->
+			<nav id="menu">
+				<h2>Menu</h2>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="generic.html">Registro</a></li>
+					<li><a href="elements.html">Información</a></li>
+				</ul>
+			</nav>
+
+			<!-- Main -->
+			<div id="main">
+				<div class="inner">
+					<header>
+						<h1>Explora la página y encuentra el botón de registro</h1>
+						<p>
+							Esta página se utiliza para analizar el comportamiento visual de los usuarios
+							mediante técnicas de eye-tracking en entornos web.
+						</p>
+					</header>
+
+					<section class="tiles">
+						<article class="style1">
+							<span class="image"><img src="images/pic01.jpg" alt="" /></span>
+							<a href="generic.html">
+								<h2>Registro</h2>
+								<div class="content">
+									<p>Haz clic aquí para registrarte.</p>
+								</div>
+							</a>
+						</article>
+
+						<article class="style2">
+							<span class="image"><img src="images/pic02.jpg" alt="" /></span>
+							<a href="#">
+								<h2>Información</h2>
+								<div class="content">
+									<p>Detalles del servicio.</p>
+								</div>
+							</a>
+						</article>
+
+						<article class="style3">
+							<span class="image"><img src="images/pic03.jpg" alt="" /></span>
+							<a href="#">
+								<h2>Contacto</h2>
+								<div class="content">
+									<p>Ponte en contacto con nosotros.</p>
+								</div>
+							</a>
+						</article>
+					</section>
+				</div>
+			</div>
+
+			<!-- Footer -->
+		<footer id="footer">
+			<div class="inner">
+				<p>&copy; HTML5 UP - Eye Tracking Demo</p>
+			</div>
+		</footer>
+
+	</div>
+
+	<!-- Heatmap overlay -->
+	<div id="heatmapContainer"
+	     style="
+	       position: fixed;
+	       top: 0;
+	       left: 0;
+	       width: 100vw;
+	       height: 100vh;
+	       pointer-events: none;
+	       z-index: 9999;">
+	</div>
+
+	<!-- Scripts base -->
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+
+	<!-- TensorFlow -->
+	<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-core"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-converter"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgl"></script>
+
+	<!-- MediaPipe FaceMesh -->
+	<script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+
+	<!-- WebGazer -->
+	<script src="https://webgazer.cs.brown.edu/webgazer.js"></script>
+
+	<!-- Heatmap -->
+	<script src="https://unpkg.com/heatmap.js@2.0.5/build/heatmap.min.js"></script>
+
+	<!-- Inicialización -->
+	<script src="js/heatmap-init.js"></script>
+	<script src="js/webgazer-init.js"></script>
+
+</body>
+</html>
